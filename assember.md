@@ -43,3 +43,5 @@ All ALU operations are 'non destructive', they set the ALU Output register to th
 | [SET](instructions/set) | Set the Destination register to the value in the next 2 bytes |
 | [FNC](instructions/fnc) | Function Call instruction, Stack is incremented, and value in GP1 register is the address of the function to jump to |
 | [FNR](instructions/fnr) | Function Call Return instruction, Stack is decremented |
+
+[Instruction Analysis](Instruction_Analysis)
